@@ -3,6 +3,7 @@
 # Y44w Control
 
 **Control your Lenovo Legion Y44w from Windows 11, without Lenovo Artery.**
+As the Official Version no Longer Supports the Y44w and the old version does not work under Windows 11
 One small EXE. Nothing to install, no internet connection.
 
 **[Download](../../releases/latest)** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Build it yourself](#build-it-yourself)

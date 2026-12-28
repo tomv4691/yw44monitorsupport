@@ -3,6 +3,7 @@
 # Y44w Control
 
 **Steuere deinen Lenovo Legion Y44w unter Windows 11, ohne Lenovo Artery.**
+Die offizielle Software Lenovo Artery unterstützt den Y44w nicht mehr, und die alte Version funktioniert unter Windows 11 nicht. Deshalb habe ich diese App gemacht.
 Eine kleine EXE. Keine Installation, keine Internetverbindung.
 
 **[Herunterladen](../../releases/latest)** · [English](README.md) · [Français](README.fr.md) · [Selbst bauen](#selbst-bauen)
