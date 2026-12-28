@@ -67,10 +67,9 @@ Developed and tested on one **Y44w-10** (EDID `LEN65EA`) with Windows 11, over D
 | Brightness, contrast, volume | Tested on the monitor |
 | Colour mode, green gain | Tested on the monitor |
 | Overdrive, dynamic contrast | Tested on the monitor |
-| Window layouts | Tested with test windows. Shift and mouse were simulated |
+| Window layouts | Tested on the monitor|
 | Red and blue gain | Included, not tested yet |
 | HDR and input switching | Included, not tested yet |
-| Game modes, blue light filter, USB charging, refresh rate overlay | Left out. The monitor showed no measurable reaction |
 | Picture-in-picture | Not supported |
 
 **Brightness is locked?** The monitor locks brightness and contrast while dynamic contrast is on. Turn it off to change them.
@@ -96,7 +95,6 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## Credits
 
 - Visual direction: [taste-skill](https://github.com/Leonxlnx/taste-skill)
-- Four motion ideas: [React Bits](https://github.com/DavidHDev/react-bits) by David Haz. Written anew for WPF, no React Bits code is included.
-- The command codes were identified from Artery's configuration files and the monitor's own capability list. No Lenovo files are included.
+- The command codes were identified from Artery's configuration files and the monitor's own capability list.
 
 Released under the [MIT licence](LICENSE). This is an independent project, not affiliated with or endorsed by Lenovo. Lenovo and Legion are trademarks of Lenovo.
