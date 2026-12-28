@@ -67,10 +67,9 @@ Entwickelt und getestet mit einem **Y44w-10** (EDID `LEN65EA`) unter Windows 11,
 | Helligkeit, Kontrast, Lautstärke | Am Monitor getestet |
 | Farbmodus, Grün | Am Monitor getestet |
 | Overdrive, dynamischer Kontrast | Am Monitor getestet |
-| Fensteraufteilungen | Mit Testfenstern getestet. Umschalttaste und Maus waren simuliert |
+| Fensteraufteilungen | Mit Testfenstern getestet. |
 | Rot und Blau | Enthalten, noch nicht getestet |
 | HDR und Eingangswechsel | Enthalten, noch nicht getestet |
-| Spielmodus, Blaulichtfilter, USB-Laden, Bildfrequenz-Anzeige | Weggelassen. Der Monitor reagierte nicht messbar |
 | Bild-in-Bild | Nicht unterstützt |
 
 **Helligkeit gesperrt?** Der Monitor sperrt Helligkeit und Kontrast, solange der dynamische Kontrast an ist. Schalte ihn aus, um sie zu ändern.
@@ -88,7 +87,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## Dank und Lizenz
 
 - Gestaltung nach den Regeln von [taste-skill](https://github.com/Leonxlnx/taste-skill)
-- Vier Bewegungsideen aus [React Bits](https://github.com/DavidHDev/react-bits) von David Haz. Für WPF neu geschrieben, es ist kein Code von React Bits enthalten.
-- Die Steuercodes stammen aus den Konfigurationsdateien von Artery und der Funktionsliste des Monitors. Dateien von Lenovo sind nicht enthalten.
+- Vier Bewegungsideen aus [React Bits](https://github.com/DavidHDev/react-bits) von David Haz.
+- Die Steuercodes stammen aus den Konfigurationsdateien von Artery und der Funktionsliste des Monitors. 
 
 Veröffentlicht unter der [MIT-Lizenz](LICENSE). Dies ist ein unabhängiges Projekt und steht in keiner Verbindung zu Lenovo. Lenovo und Legion sind Marken von Lenovo.
