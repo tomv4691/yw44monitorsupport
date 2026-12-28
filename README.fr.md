@@ -67,10 +67,9 @@ Développé et testé avec un seul **Y44w-10** (EDID `LEN65EA`) sous Windows 11,
 | Luminosité, contraste, volume | Testé sur l’écran |
 | Mode de couleur, vert | Testé sur l’écran |
 | Overdrive, contraste dynamique | Testé sur l’écran |
-| Dispositions de fenêtres | Testé avec des fenêtres de test. La touche Maj et la souris étaient simulées |
+| Dispositions de fenêtres | Testé sur l’écran |
 | Rouge et bleu | Inclus, pas encore testé |
 | HDR et changement d’entrée | Inclus, pas encore testé |
-| Modes de jeu, filtre de lumière bleue, charge USB, affichage de la fréquence | Omis. L’écran n’a montré aucune réaction mesurable |
 | Image dans l’image | Non pris en charge |
 
 **Luminosité verrouillée ?** L’écran verrouille la luminosité et le contraste tant que le contraste dynamique est activé. Désactivez-le pour les modifier.
@@ -88,7 +87,6 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## Remerciements et licence
 
 - Direction visuelle : [taste-skill](https://github.com/Leonxlnx/taste-skill)
-- Quatre idées d’animation : [React Bits](https://github.com/DavidHDev/react-bits) de David Haz. Réécrites pour WPF, sans code de React Bits.
-- Les codes de commande proviennent des fichiers de configuration d’Artery et de la liste de fonctions de l’écran. Aucun fichier de Lenovo n’est inclus.
+- Les codes de commande proviennent des fichiers de configuration d’Artery et de la liste de fonctions de l’écran.
 
 Publié sous [licence MIT](LICENSE). Projet indépendant, sans lien avec Lenovo ni approbation de sa part. Lenovo et Legion sont des marques de Lenovo.
